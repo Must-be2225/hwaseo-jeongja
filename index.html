@@ -127,6 +127,7 @@ ul{margin:0;padding:0;list-style:none}
 }
 .hero-lead strong{color:#fff;font-weight:700}
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.hero-actions>:not(.btn-live){flex:1 1 auto}
 .hero-live-note{margin-top:14px;font-size:14.5px;color:#AFC0D8}
 .hero-live-note strong{color:var(--gold);font-weight:700}
 .btn{
@@ -141,6 +142,7 @@ ul{margin:0;padding:0;list-style:none}
 .btn-ghost{background:rgba(255,255,255,.06);color:#fff;border-color:rgba(255,255,255,.28)}
 .btn-ghost:hover{background:rgba(255,255,255,.12)}
 .btn-live{
+  flex:1 1 100%;justify-content:flex-start;
   background:#fff;color:var(--navy);border-color:#fff;
   box-shadow:0 12px 28px rgba(0,0,0,.24);
 }
@@ -150,7 +152,7 @@ ul{margin:0;padding:0;list-style:none}
   box-shadow:0 0 0 4px rgba(200,164,92,.22);flex:0 0 auto;
   animation:livePulse 2.4s ease-in-out infinite;
 }
-.btn-live .arr{font-size:14px;font-weight:800;color:#8C6F2E}
+.btn-live .arr{margin-left:auto;font-size:15px;font-weight:800;color:#8C6F2E}
 @keyframes livePulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.55;transform:scale(.82)}}
 
 .hero-card{
