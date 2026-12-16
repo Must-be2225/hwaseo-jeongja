@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 # 부동산이즈 화서역정자 홈페이지 → GitHub Pages 배포 스크립트
-# 저장소(Must-be2225/hwaseo-realty)가 만들어지고 Pickle GitHub 연결이 그 저장소에
+# 저장소(Must-be2225/hwaseo-jeongja)가 만들어지고 Pickle GitHub 연결이 그 저장소에
 # 접근할 수 있게 된 뒤에 실행합니다.  사용법:  bash hwaseo-realty/deploy.sh
 set -euo pipefail
 
-REPO="Must-be2225/hwaseo-realty"
+REPO="Must-be2225/hwaseo-jeongja"
 DIR="$(cd "$(dirname "$0")" && pwd)"
 cd "$DIR"
 
@@ -33,7 +33,7 @@ else
 fi
 
 echo "④ 배포 대기"
-URL="https://must-be2225.github.io/hwaseo-realty/"
+URL="https://must-be2225.github.io/hwaseo-jeongja/"
 for i in $(seq 1 30); do
   code=$(curl -s -o /dev/null -w "%{http_code}" "$URL" || true)
   echo "  [$i] $code $URL"

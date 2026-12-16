@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://must-be2225.github.io/hwaseo-realty/sitemap.xml
+Sitemap: https://must-be2225.github.io/hwaseo-jeongja/sitemap.xml

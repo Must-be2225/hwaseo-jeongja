@@ -6,7 +6,7 @@
 주력은 화서역파크푸르지오(아파트·오피스텔), 화서역푸르지오브리시엘, 꽃뫼노을마을 대동아파트 등
 **장안구 정자동 단지**입니다. 상호의 ‘화서역’은 인접한 화서역 생활권까지 함께 보기 때문입니다.
 
-- 배포 주소: https://must-be2225.github.io/hwaseo-realty/
+- 배포 주소: https://must-be2225.github.io/hwaseo-jeongja/
 - 구성: `index.html`(단일 페이지) · `assets/ceo-profile.jpg`(대표 프로필 사진) · `robots.txt` · `sitemap.xml`
 
 ## 페이지 구성
