@@ -17,7 +17,7 @@ if [ ! -d .git ]; then
   git remote add origin "https://github.com/$REPO.git"
 fi
 git checkout -q -B main
-git add index.html robots.txt sitemap.xml README.md deploy.sh assets
+git add index.html robots.txt sitemap.xml README.md deploy.sh assets CNAME
 git -c user.name="Must-be2225" -c user.email="Must-be2225@users.noreply.github.com" \
     commit -q -m "부동산이즈 화서역정자 공인중개사사무소 홈페이지" || echo "  (변경 없음)"
 git push -q -u origin main
@@ -33,7 +33,7 @@ else
 fi
 
 echo "④ 배포 대기"
-URL="https://must-be2225.github.io/hwaseo-jeongja/"
+URL="https://hwaseojeongja.kr/"
 for i in $(seq 1 30); do
   code=$(curl -s -o /dev/null -w "%{http_code}" "$URL" || true)
   echo "  [$i] $code $URL"
