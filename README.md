@@ -44,5 +44,5 @@
 
 ## OpenAI ChatGPT 비즈니스 허브 인증
 
-`index.html`의 `<head>` 안에 인증용 HTML 메타 태그를 넣을 자리를 주석으로 표시해 두었습니다.
-비즈니스 허브에서 HTML 메타 태그 방식이 제공될 경우 그 태그를 그대로 붙여 넣으면 됩니다.
+ChatGPT 비즈니스 허브의 HTML 태그 방식(`business-profile-verification` 메타 태그)으로
+`https://hwaseojeongja.kr` 도메인 소유권을 인증합니다. 인증 태그는 `index.html`의 `<head>` 안에 있습니다.
