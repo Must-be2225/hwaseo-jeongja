@@ -17,7 +17,7 @@ if [ ! -d .git ]; then
   git remote add origin "https://github.com/$REPO.git"
 fi
 git checkout -q -B main
-git add index.html robots.txt sitemap.xml README.md deploy.sh
+git add index.html robots.txt sitemap.xml README.md deploy.sh assets
 git -c user.name="Must-be2225" -c user.email="Must-be2225@users.noreply.github.com" \
     commit -q -m "부동산이즈 화서역정자 공인중개사사무소 홈페이지" || echo "  (변경 없음)"
 git push -q -u origin main

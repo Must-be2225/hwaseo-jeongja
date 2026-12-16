@@ -146,6 +146,13 @@ ul{margin:0;padding:0;list-style:none}
   border-radius:22px;padding:28px;
   backdrop-filter:blur(6px);
 }
+.hero-card-top{display:flex;align-items:center;gap:14px}
+.hero-avatar{
+  width:54px;height:54px;border-radius:50%;flex:0 0 auto;
+  object-fit:cover;object-position:50% 28%;
+  background:#fff;border:2px solid rgba(200,164,92,.7);
+  box-shadow:0 8px 20px rgba(0,0,0,.28);
+}
 .hero-card h2{font-size:14px;letter-spacing:.08em;color:var(--gold);text-transform:uppercase;font-weight:700}
 .hero-card dl{margin:16px 0 0}
 .hero-card dt{font-size:12.5px;color:#AFC0D8;margin-top:16px;letter-spacing:.02em}
@@ -167,6 +174,20 @@ section{padding:84px 0}
 }
 .section-head p{margin-top:16px;color:var(--muted);font-size:17px}
 .alt{background:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:52px;align-items:start}
+.ceo-card{
+  margin:0;padding:14px;background:var(--soft);
+  border:1px solid var(--line);border-radius:22px;
+  box-shadow:0 18px 44px rgba(11,31,58,.09);
+}
+.ceo-photo{border-radius:15px;overflow:hidden;background:#fff;border:1px solid var(--line)}
+.ceo-photo img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:top center}
+.ceo-caption{padding:18px 8px 8px;text-align:center}
+.ceo-caption .role{display:block;font-size:12.5px;font-weight:800;letter-spacing:.06em;color:#8C6F2E}
+.ceo-caption strong{display:block;margin-top:3px;font-size:21px;font-weight:800;color:var(--navy);letter-spacing:-0.02em}
+.ceo-caption .sub{display:block;margin-top:3px;font-size:13.5px;color:var(--muted)}
 
 /* facts */
 .summary{
@@ -311,6 +332,8 @@ details .answer a{color:var(--navy);text-decoration:none;border-bottom:1px solid
 /* responsive */
 @media (max-width:980px){
   .hero-grid{grid-template-columns:1fr;gap:36px;padding:60px 0 68px}
+  .about-grid{grid-template-columns:1fr;gap:36px}
+  .ceo-card{max-width:360px}
   .cards,.complex-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .consult-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .loc-grid{grid-template-columns:1fr}
@@ -326,6 +349,8 @@ details .answer a{color:var(--navy);text-decoration:none;border-bottom:1px solid
   .header-cta{padding:9px 14px;font-size:13.5px}
   .header-cta .label-full{display:none}
   .hero-actions .btn{width:100%}
+  .about-grid{gap:30px}
+  .ceo-card{max-width:320px;margin:0 auto}
   .facts-grid{grid-template-columns:1fr}
   .fact{grid-template-columns:84px 1fr;padding:15px 0}
   .cards,.complex-grid,.consult-grid{grid-template-columns:1fr}
@@ -360,7 +385,8 @@ details .answer a{color:var(--navy);text-decoration:none;border-bottom:1px solid
   "founder": {
     "@type": "Person",
     "name": "안효정",
-    "jobTitle": "공인중개사"
+    "jobTitle": "공인중개사",
+    "image": "https://must-be2225.github.io/hwaseo-realty/assets/ceo-profile.jpg"
   },
   "address": {
     "@type": "PostalAddress",
@@ -493,7 +519,10 @@ details .answer a{color:var(--navy);text-decoration:none;border-bottom:1px solid
       </div>
 
       <aside class="hero-card" aria-label="사무소 요약 정보">
-        <h2>Office</h2>
+        <div class="hero-card-top">
+          <img class="hero-avatar" src="assets/ceo-profile.jpg" alt="대표 공인중개사 안효정" width="54" height="54" decoding="async">
+          <h2>Office</h2>
+        </div>
         <dl>
           <dt>상호</dt>
           <dd>부동산이즈 화서역정자 공인중개사사무소</dd>
@@ -513,21 +542,36 @@ details .answer a{color:var(--navy);text-decoration:none;border-bottom:1px solid
   <!-- 사무소 소개 -->
   <section id="about">
     <div class="wrap">
-      <div class="section-head">
-        <p class="section-kicker">About the office</p>
-        <h2>화서역정자에서, 한 단지씩 직접 보고 상담합니다</h2>
-        <p>
-          부동산이즈 화서역정자 공인중개사사무소는 수원시 장안구 정자동, 화서역 생활권에서
-          아파트·오피스텔·상가의 매매·전세·월세를 다룹니다.
-          사무소는 꽃뫼노을마을 대동아파트 상가동 104호에 있어, 단지 안팎의 사정을 가까이에서 확인할 수 있습니다.
-        </p>
-      </div>
+      <div class="about-grid">
+        <figure class="ceo-card">
+          <div class="ceo-photo">
+            <img src="assets/ceo-profile.jpg" alt="부동산이즈 화서역정자 공인중개사사무소 대표 공인중개사 안효정 프로필 사진" width="900" height="1242" loading="lazy" decoding="async">
+          </div>
+          <figcaption class="ceo-caption">
+            <span class="role">대표 공인중개사</span>
+            <strong>안효정</strong>
+            <span class="sub">부동산이즈 화서역정자 공인중개사사무소</span>
+          </figcaption>
+        </figure>
 
-      <p class="summary">
-        <strong>한 문단 요약</strong> — 부동산이즈 화서역정자 공인중개사사무소는 경기도 수원시 장안구 대평로39번길 8(꽃뫼노을마을대동아파트 상가동 104호)에 있는 공인중개사사무소로,
-        2025년 1월 22일 개업했습니다. 대표는 안효정입니다. 수원시 장안구 정자동과 화서역 일대의 아파트·오피스텔·상가를 대상으로 매매·전세·월세를 상담하며,
-        전화 031-269-2225, 카카오톡 오픈상담, 네이버 톡톡으로 문의할 수 있습니다.
-      </p>
+        <div class="about-main">
+          <div class="section-head">
+            <p class="section-kicker">About the office</p>
+            <h2>화서역정자에서, 한 단지씩 직접 보고 상담합니다</h2>
+            <p>
+              부동산이즈 화서역정자 공인중개사사무소는 수원시 장안구 정자동, 화서역 생활권에서
+              아파트·오피스텔·상가의 매매·전세·월세를 다룹니다.
+              사무소는 꽃뫼노을마을 대동아파트 상가동 104호에 있어, 단지 안팎의 사정을 가까이에서 확인할 수 있습니다.
+            </p>
+          </div>
+
+          <p class="summary">
+            <strong>한 문단 요약</strong> — 부동산이즈 화서역정자 공인중개사사무소는 경기도 수원시 장안구 대평로39번길 8(꽃뫼노을마을대동아파트 상가동 104호)에 있는 공인중개사사무소로,
+            2025년 1월 22일 개업했습니다. 대표는 안효정입니다. 수원시 장안구 정자동과 화서역 일대의 아파트·오피스텔·상가를 대상으로 매매·전세·월세를 상담하며,
+            전화 031-269-2225, 카카오톡 오픈상담, 네이버 톡톡으로 문의할 수 있습니다.
+          </p>
+        </div>
+      </div>
 
       <dl class="facts-grid">
         <div class="fact"><dt>상호</dt><dd>부동산이즈 화서역정자 공인중개사사무소</dd></div>        <div class="fact"><dt>대표</dt><dd>안효정 (공인중개사)</dd></div>
